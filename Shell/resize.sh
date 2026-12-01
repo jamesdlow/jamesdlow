@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/bin/bash
 sips -z 2688 1242 1242x2208bb-1.png
 sips -z 2688 1242 1242x2208bb-2.png
 sips -z 2688 1242 1242x2208bb-3.png

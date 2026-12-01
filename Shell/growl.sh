@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/bin/bash
 #-----------------------------------------------------------------------------
 # growl - Send the a message to Mac OS X Growl <http://growl.info> via a
 #         Unix shell script.  
